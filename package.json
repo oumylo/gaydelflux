@@ -1,0 +1,14 @@
+{
+  "name": "gaydelflux",
+  "version": "1.0.0",
+  "description": "ERP Gaydel Flux",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  },
+  "license": "ISC"
+}

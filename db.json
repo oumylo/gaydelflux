@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "admin",
+      "nom": "Diallo",
+      "prenom": "Mamadou",
+      "matricule": "DG001",
+      "password": "1234"
+    }
+  ]
+}
